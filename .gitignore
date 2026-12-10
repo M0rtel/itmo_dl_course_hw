@@ -1,0 +1,19 @@
+# Материалы лекций
+/Lectures/
+
+# Python и Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Локальные настройки
+.idea/
+.vscode/
+.env
+.env.local
+.DS_Store
+Thumbs.db
