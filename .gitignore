@@ -1,1 +1,23 @@
+# Материалы лекций
+/Lectures/
+
+# Датасет FashionMNIST, логи TensorBoard и веса модели
+/HWs/hw_2/data/
+/HWs/hw_2/logs/
+
+# Python и Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# Локальные настройки
 .idea/
+.vscode/
+.env
+.env.local
+.DS_Store
+Thumbs.db
